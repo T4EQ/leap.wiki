@@ -42,6 +42,7 @@ listen_port = 80
 
 Then, over in the target computer (with `ssh t4eq@vds.local`) prepare to run the software:
 ```sh
+$ sudo rm -r /var/lib/vds/
 $ mkdir -p /var/lib/vds/{runtime_path,content_path,config}
 $ cat >/var/lib/vds/config/config.toml <<EOF
 debug = false
@@ -74,3 +75,5 @@ Finally execute the VDS software within `tmux` to ensure that the program keeps 
 $ tmux
 $ ./vds-server
 ```
+
+Then, on you host computer, use your browser (Firefox/Chrome) to navigate to `http://vds.local`. You can see the VDS status at `http://vds.local/status`.
