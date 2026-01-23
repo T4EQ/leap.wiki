@@ -59,3 +59,16 @@ The following pictures can be used to double-check the connections:
 <img src="https://github.com/user-attachments/assets/9eb43880-c2b9-4e3a-8bfb-2b1646fece51" width="800">
 <img src="https://github.com/user-attachments/assets/73f868ed-6512-4604-969c-223773cbeedc" width="800> 
 </p>
+
+# Initial boot
+
+During the initial boot after assembly, the Raspberry Pi should refresh the display (which is obvious by the alternating black and white colors on it) and display the new IP address and hostname.
+
+You may then connect to the VDS over SSH with `ssh t4eq@vds.local` or, in case you don't have mDNS setup on your host computer `ssh t4eq@<IP ADDRESS>` using the IP address shown in the display.
+
+At this time the *default password* is configured to *t4eq*.
+
+## Configuring WiFi
+
+Unless required, it is recommended to use Ethernet connectivity when possible. To configure WiFi you will need first an Ethernet connection to a network with DHCP. Once the Raspberry Pi has configured the ethernet interface, you can SSH into it and run `sudo raspi-config`. Enter the menu `System Options` and then `Wireless LAN` and configure the SSID and password of the network.
+
