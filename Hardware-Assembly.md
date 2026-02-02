@@ -45,7 +45,7 @@ The numbers inside each pin indicate the `Pin number`. They should not be confus
 | e-Paper  | 40-pin header pin number |
 |----------|--------------------------|
 | VCC      | 1                        |
-| GND      | 5                        |
+| GND      | 6                        |
 | DIN      | 19                       |
 | CLK      | 23                       |
 | CS       | 24                       |
