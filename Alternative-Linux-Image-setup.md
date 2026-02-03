@@ -14,21 +14,6 @@ Note that after the last command above, the `VDS-Setup` network will no longer b
 
 At this time the operating system of the VDS needs to be installed and configured manually. This guide describes the steps taken to get the Raspberry Pi OS in working condition before we can install and install and use the VDS application.
 
-# Provision SD card with [Raspberry Pi Imager](https://www.raspberrypi.com/software/)
-
-1. Install Raspberry Pi Imager on your computer, following the installation instructions found [here](https://www.raspberrypi.com/software/).
-1. Insert the SD card to your computer
-1. Open Raspberry Pi Imager.
-1. Select `Raspberry Pi 4` when asked for the target device.
-1. Select `Raspberry Pi OS (other)` and then `Raspberry Pi OS Lite (64-bit)` when asked for the operating system.
-1. Select the SD card when asked for the target storage drive.
-1. Insert `vds` as the system hostname.
-1. Insert the corresponding localization settings.
-1. Use the `t4eq` username and `t4eq` password.
-1. (optional) Configure the WiFi SSID and Password.
-1. Activate SSH using password authentication.
-1. Write the image to the SD card.
-
 ## SSD Drive configuration
 
 Now let's partition the USB drive. In almost all likelihood the drive will be present as `/dev/sda`, but you can double check with commands such as `sudo fdisk -l`, `lsblk` or looking at `dmesg` output. The remainder of this guide assumes that the drive is present at `/dev/sda`.
