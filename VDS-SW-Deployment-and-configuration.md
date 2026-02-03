@@ -75,6 +75,8 @@ Finally execute the VDS software within `tmux` to ensure that the program keeps 
 
 ```
 $ tmux
+$ mkdir -p /var/lib/vds/content_path
+$ mkdir -p /var/lib/vds/runtime_path
 $ ./vds-server
 ```
 
