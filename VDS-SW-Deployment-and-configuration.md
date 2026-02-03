@@ -70,10 +70,9 @@ listen_port = 80
 EOF
 ```
 
-Finally execute the VDS software within `tmux` to ensure that the program keeps running after you detach from SSH:
+Finally execute the VDS software with:
 
 ```
-$ tmux
 $ mkdir -p /var/lib/vds/content_path
 $ mkdir -p /var/lib/vds/runtime_path
 $ sudo ./vds-server
