@@ -12,4 +12,4 @@ $ nmcli dev wifi connect <WIFI-SSID> password <WIFI-PASSWORD> # Run this once th
 
 Note that after the last command above, the `VDS-Setup` network will no longer be available. If you introduced the wrong credentials, you will have to re-flash the SD card and repeat the procedure. However, if everything worked, the raspberry pi will connect to the network and then you will be able to ssh into it using `ssh t4eq@vds.local` as well, assuming you are connected to the same network.
 
-Now follow all the steps from https://github.com/T4EQ/vds/wiki/Setup-Linux-Image#ssd-drive-configuration
+Now follow all the steps from https://github.com/T4EQ/vds/wiki/Setup-Linux-Image#ssd-drive-configuration to configure the SSD drive.
