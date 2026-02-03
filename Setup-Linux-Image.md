@@ -32,7 +32,7 @@ Now let's partition the USB drive. In almost all likelihood the drive will be pr
 
 We can partition the drive with:
 ```sh
-$ sudo fdisk <<EOF
+$ sudo fdisk /dev/sda <<EOF
 g
 n
 1
