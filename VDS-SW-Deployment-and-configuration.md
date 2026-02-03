@@ -12,7 +12,6 @@ The image is now available at `result/bin/vds-server`. Copy this file to the tar
 
 ```sh
 scp ./result/bin/vds-server t4eq@vds.local:~/vds-server
-ssh t4eq@vds.local "sudo setcap cap_net_bind_service=eip ~/vds-server"
 ```
 
 Before running the VDS software, we need a configuration file. A template for this file can be obtained from [here](https://github.com/T4EQ/vds/blob/main/docs/vds_config_template.toml). *Note that this example is not meant to be used blindly, as it is mostly helpful for local development*.
@@ -77,7 +76,7 @@ Finally execute the VDS software within `tmux` to ensure that the program keeps 
 $ tmux
 $ mkdir -p /var/lib/vds/content_path
 $ mkdir -p /var/lib/vds/runtime_path
-$ ./vds-server
+$ sudo ./vds-server
 ```
 
 Then, on you host computer, use your browser (Firefox/Chrome) to navigate to `http://vds.local`. You can see the VDS status at `http://vds.local/status`.
