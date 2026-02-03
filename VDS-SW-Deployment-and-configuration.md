@@ -6,6 +6,8 @@ $ cd vds
 $ nix build .#vds-target
 ```
 
+If you are using a release, you don't need to build the image. Releases are pre-built already at https://github.com/T4EQ/vds/releases.
+
 The image is now available at `result/bin/vds-server`. Copy this file to the target computer over SSH and make sure it can bind to network ports below 1024 
 
 ```sh
