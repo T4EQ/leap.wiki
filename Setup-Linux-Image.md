@@ -1,4 +1,4 @@
-At this time the operating system of the VDS needs to be installed and configured manually. This guide describes the steps taken to get the Raspberry Pi OS in working condition before we can install and install and use the VDS application.
+At this time the operating system of LEAP needs to be installed and configured manually. This guide describes the steps taken to get the Raspberry Pi OS in working condition before we can install and install and use the LEAP application.
 
 # Provision SD card with [Raspberry Pi Imager](https://www.raspberrypi.com/software/)
 
@@ -8,7 +8,7 @@ At this time the operating system of the VDS needs to be installed and configure
 1. Select `Raspberry Pi 4` when asked for the target device.
 1. Select `Raspberry Pi OS (other)` and then `Raspberry Pi OS Lite (64-bit)` when asked for the operating system.
 1. Select the SD card when asked for the target storage drive.
-1. Insert `vds` as the system hostname.
+1. Insert `leap` as the system hostname.
 1. Insert the corresponding localization settings.
 1. Use the `t4eq` username and `t4eq` password.
 1. (optional) Configure the WiFi SSID and Password.
@@ -17,7 +17,7 @@ At this time the operating system of the VDS needs to be installed and configure
 
 # First boot and additional setup
 
-After first boot you can SSH into the target computer using `ssh t4eq@vds.local` if your computer is connected to the same network as the Raspberry Pi.
+After first boot you can SSH into the target computer using `ssh t4eq@leap.local` if your computer is connected to the same network as the Raspberry Pi.
 
 ## SSD Drive configuration
 
@@ -57,17 +57,17 @@ Device     Start       End   Sectors   Size Type
 /dev/sda1   2048 500117503 500115456 238.5G Linux filesystem
 ```
 
-Now lets create a file system inside the one partition we created. We label it `VDS_DATA` to be able to refer to it later.
+Now let's create a file system inside the one partition we created. We label it `LEAP_DATA` to be able to refer to it later.
 ```sh
-sudo mkfs.ext4 -L VDS_DATA /dev/sda1
+sudo mkfs.ext4 -L LEAP_DATA /dev/sda1
 ```
 
 At this point, we just need to make sure that it gets mounted automatically on boot with:
 ```sh
 $ sudo -i
-# mkdir -p /var/lib/vds/
-# echo "LABEL=VDS_DATA  /var/lib/vds/  ext4  defaults,noatime,nofail  0  2" >> /etc/fstab
-# chown -R t4eq /var/lib/vds
+# mkdir -p /var/lib/leap/
+# echo "LABEL=LEAP_DATA  /var/lib/leap/  ext4  defaults,noatime,nofail  0  2" >> /etc/fstab
+# chown -R t4eq /var/lib/leap
 # exit
 ```
 
@@ -76,7 +76,7 @@ Check that the filesystem gets mounted:
 $ sudo systemctl daemon-reload
 $ sudo mount -a
 $ sudo mount | grep sda1
-/dev/sda1 on /var/lib/vds type ext4 (rw,noatime)
+/dev/sda1 on /var/lib/leap type ext4 (rw,noatime)
 ```
 
-The system is finally ready to execute the VDS software.
+The system is finally ready to execute the LEAP software.
