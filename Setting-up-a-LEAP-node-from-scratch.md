@@ -45,4 +45,4 @@ Device     Boot Start     End Sectors  Size Id Type
 - Refresh the storage devices and select the right device. 
 - Follow the rest of the instruction prompts until the device is fully configured.
 
-After configuration the device will be available at `http://t4eq.local`. A status page will show diagnostics information at `http://leap.local/status`. 
+After configuration the device will be available at `http://leap.local`. A status page will show diagnostics information at `http://leap.local/status`. 
